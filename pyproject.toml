@@ -5,7 +5,7 @@ requires-python = ">=3.14.2"
 
 [dependency-groups]
 dev = [
-    "pytest-homeassistant-custom-component",
+    "pytest-homeassistant",
     "beautifulsoup4>=4.12.0",
 ]
 
@@ -13,6 +13,9 @@ dev = [
 testpaths = ["tests"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
+# Let Home Assistant install its httpx alias before respx is imported.
+addopts = "-p no:respx"
+pythonpath = ["."]
 
 [tool.ruff]
 target-version = "py314"
