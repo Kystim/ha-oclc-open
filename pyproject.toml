@@ -7,6 +7,7 @@ requires-python = ">=3.14.2"
 dev = [
     "pytest-homeassistant",
     "beautifulsoup4>=4.12.0",
+    "ruff>=0.17.6",
 ]
 
 [tool.pytest.ini_options]

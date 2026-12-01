@@ -10,7 +10,7 @@ updates:
       actions:
         patterns: ["*"]
 
-  # Development dependencies in uv.lock (pytest-homeassistant, bs4).
+  # Development dependencies in uv.lock (pytest-homeassistant, bs4, ruff).
   - package-ecosystem: uv
     directory: /
     schedule:

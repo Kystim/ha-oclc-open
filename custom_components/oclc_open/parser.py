@@ -216,7 +216,7 @@ def parse_date(text: str | None) -> date | None:
         return None
     if match := _DATE_RE.search(text):
         try:
-            return datetime.strptime(match.group(1), "%d.%m.%Y").date()  # noqa: DTZ007
+            return datetime.strptime(match.group(1), "%d.%m.%Y").date()
         except ValueError:
             return None
     return None
