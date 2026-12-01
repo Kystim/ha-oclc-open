@@ -92,8 +92,7 @@ Or manually:
 
 Updates appear as update entities; installing an update needs a restart.
 
-On Home Assistant before 2026.11 with standalone HACS: HACS → ⋮ → *Custom
-repositories* → the URL above, type *Integration*, then restart after installing.
+Requires Home Assistant 2026.11 or newer.
 
 The device is named after the library ("Iserlohn library" / "Bücherei Iserlohn"),
 so dashboard cards show names like "Iserlohn library Next due date".
